@@ -32,6 +32,7 @@ const code128TagHandler = require('./code128TagHandler');
 const qrCodeTagHandler = require('./qrCodeTagHandler');
 const normalTagHandler = require('./normalTagHandler');
 const imgTagHandler = require('./imgTagHandler');
+const hTagHandler = require('./hTagHandler')
 
 const handlersCollection = [
   // order matters
@@ -63,6 +64,9 @@ const handlersCollection = [
   doubleHeightTagHandler,
   doubleWidthTagHandler,
   quadAreaTagHandler,
+
+  hTagHandler,
+
   normalTagHandler,
 
   divOrPTagsHandler,
@@ -173,6 +177,6 @@ module.exports = function(dirtyXml, characterSet) {
   // const cleanXml = dirtyXml;
   // const result = convert(cleanXml);
   // console.log('-----');
-  // console.log(JSON.stringify(result, null, 2));
+  //console.log(JSON.stringify(cleanXml, null, 2));
   return convert(cleanXml, characterSet);
 };
