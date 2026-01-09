@@ -33,6 +33,7 @@ const qrCodeTagHandler = require('./qrCodeTagHandler');
 const normalTagHandler = require('./normalTagHandler');
 const imgTagHandler = require('./imgTagHandler');
 const hTagHandler = require('./hTagHandler')
+const liTagHandler = require('./liTagHander')
 
 const handlersCollection = [
   // order matters
@@ -66,6 +67,8 @@ const handlersCollection = [
   quadAreaTagHandler,
 
   hTagHandler,
+
+  liTagHandler,
 
   normalTagHandler,
 
